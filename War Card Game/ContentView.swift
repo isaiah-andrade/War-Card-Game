@@ -9,11 +9,55 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        ZStack {
+            Image("background-plain")
+            VStack {
+                
+                // logo
+                Spacer()
+                Image("logo")
+                Spacer()
+                
+                // cards
+                HStack {
+                    Spacer()
+                    Image ("card2")
+                    Spacer()
+                    Image ("card3")
+                    Spacer()
+                }
+                Spacer()
+                
+                // button
+                Image("button")
+                Spacer()
+                
+                // scores
+                HStack {
+                    Spacer()
+                    VStack {
+                        Text("Player")
+                            .font(.headline)
+                            .padding(.bottom)
+                        Text("0")
+                            .font(.largeTitle)
+                    }
+                    Spacer()
+                    VStack {
+                        
+                        Text("CPU")
+                            .font(.headline)
+                            .padding(.bottom)
+                        Text("0")
+                            .font(.largeTitle)
+                        
+                    }
+                    Spacer()
+                }
+                .foregroundStyle(.white)
+                .font(.headline)
+                Spacer()
+            }
         }
         .padding()
     }
